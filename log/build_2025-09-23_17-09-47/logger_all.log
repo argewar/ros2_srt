@@ -1,0 +1,184 @@
+[0.188s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.188s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x728e6c658d00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x728e6c7cd8d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x728e6c7cd8d0>>)
+[0.424s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.425s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.425s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rbe-01/workspace/ros2_srt'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.425s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.437s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.438s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extensions ['ignore', 'ignore_ament_install']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extension 'ignore'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extension 'ignore_ament_install'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extensions ['colcon_pkg']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extension 'colcon_pkg'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extensions ['colcon_meta']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extension 'colcon_meta'
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extensions ['ros']
+[0.439s] Level 1:colcon.colcon_core.package_identification:_identify(src/ex_2) by extension 'ros'
+[0.442s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ex_2' with type 'ros.ament_python' and name 'ex_2'
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extensions ['ignore', 'ignore_ament_install']
+[0.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extension 'ignore'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extension 'ignore_ament_install'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extensions ['colcon_pkg']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extension 'colcon_pkg'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extensions ['colcon_meta']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extension 'colcon_meta'
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extensions ['ros']
+[0.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/meu_novo_pacote) by extension 'ros'
+[0.444s] DEBUG:colcon.colcon_core.package_identification:Package 'src/meu_novo_pacote' with type 'ros.ament_python' and name 'meu_novo_pacote'
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.444s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.483s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.483s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.487s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 302 installed packages in /opt/ros/humble
+[0.488s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'cmake_target' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'cmake_clean_first' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'cmake_force_configure' from command line to 'False'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'ament_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.524s] Level 5:colcon.colcon_core.verb:set package 'ex_2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.524s] DEBUG:colcon.colcon_core.verb:Building package 'ex_2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rbe-01/workspace/ros2_srt/build/ex_2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rbe-01/workspace/ros2_srt/install/ex_2', 'merge_install': False, 'path': '/home/rbe-01/workspace/ros2_srt/src/ex_2', 'symlink_install': True, 'test_result_base': None}
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'cmake_target' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'cmake_clean_cache' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'cmake_clean_first' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'cmake_force_configure' from command line to 'False'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'ament_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'catkin_cmake_args' from command line to 'None'
+[0.525s] Level 5:colcon.colcon_core.verb:set package 'meu_novo_pacote' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.525s] DEBUG:colcon.colcon_core.verb:Building package 'meu_novo_pacote' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote', 'merge_install': False, 'path': '/home/rbe-01/workspace/ros2_srt/src/meu_novo_pacote', 'symlink_install': True, 'test_result_base': None}
+[0.525s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.526s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.527s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/rbe-01/workspace/ros2_srt/src/ex_2' with build type 'ament_python'
+[0.527s] Level 1:colcon.colcon_core.shell:create_environment_hook('ex_2', 'ament_prefix_path')
+[0.531s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.531s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/hook/ament_prefix_path.ps1'
+[0.532s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/hook/ament_prefix_path.dsv'
+[0.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/hook/ament_prefix_path.sh'
+[0.534s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.534s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.537s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/rbe-01/workspace/ros2_srt/src/meu_novo_pacote' with build type 'ament_python'
+[0.537s] Level 1:colcon.colcon_core.shell:create_environment_hook('meu_novo_pacote', 'ament_prefix_path')
+[0.538s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/hook/ament_prefix_path.ps1'
+[0.538s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/hook/ament_prefix_path.dsv'
+[0.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/hook/ament_prefix_path.sh'
+[0.539s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.539s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.799s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/rbe-01/workspace/ros2_srt/src/ex_2'
+[0.799s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.799s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.066s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/rbe-01/workspace/ros2_srt/src/meu_novo_pacote'
+[1.066s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.066s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.448s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rbe-01/workspace/ros2_srt/build/ex_2': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/ex_2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/ex_2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/ex_2/build --no-deps symlink_data
+[1.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/build --no-deps symlink_data
+[1.895s] Level 1:colcon.colcon_core.shell:create_environment_hook('meu_novo_pacote', 'pythonpath_develop')
+[1.896s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/share/meu_novo_pacote/hook/pythonpath_develop.ps1'
+[1.897s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote' returned '0': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/build --no-deps symlink_data
+[1.898s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/share/meu_novo_pacote/hook/pythonpath_develop.dsv'
+[1.898s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/share/meu_novo_pacote/hook/pythonpath_develop.sh'
+[1.906s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote' for CMake module files
+[1.907s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote' for CMake config files
+[1.908s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib'
+[1.908s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/bin'
+[1.908s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/pkgconfig/meu_novo_pacote.pc'
+[1.908s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages'
+[1.908s] Level 1:colcon.colcon_core.shell:create_environment_hook('meu_novo_pacote', 'pythonpath')
+[1.909s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/hook/pythonpath.ps1'
+[1.909s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/hook/pythonpath.dsv'
+[1.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/hook/pythonpath.sh'
+[1.911s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/bin'
+[1.911s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(meu_novo_pacote)
+[1.911s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/package.ps1'
+[1.913s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/package.dsv'
+[1.914s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/package.sh'
+[1.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/package.bash'
+[1.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote/package.zsh'
+[1.919s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/colcon-core/packages/meu_novo_pacote)
+[1.920s] Level 1:colcon.colcon_core.shell:create_environment_hook('ex_2', 'pythonpath_develop')
+[1.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/build/ex_2/share/ex_2/hook/pythonpath_develop.ps1'
+[1.922s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rbe-01/workspace/ros2_srt/build/ex_2/share/ex_2/hook/pythonpath_develop.dsv'
+[1.922s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rbe-01/workspace/ros2_srt/build/ex_2' returned '0': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/ex_2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/ex_2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/ex_2/build --no-deps symlink_data
+[1.923s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/build/ex_2/share/ex_2/hook/pythonpath_develop.sh'
+[1.924s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/ex_2' for CMake module files
+[1.924s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/ex_2' for CMake config files
+[1.925s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/ex_2/lib'
+[1.925s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/ex_2/bin'
+[1.926s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/ex_2/lib/pkgconfig/ex_2.pc'
+[1.926s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/ex_2/lib/python3.10/site-packages'
+[1.926s] Level 1:colcon.colcon_core.shell:create_environment_hook('ex_2', 'pythonpath')
+[1.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/hook/pythonpath.ps1'
+[1.927s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/hook/pythonpath.dsv'
+[1.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/hook/pythonpath.sh'
+[1.929s] Level 1:colcon.colcon_core.environment:checking '/home/rbe-01/workspace/ros2_srt/install/ex_2/bin'
+[1.929s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ex_2)
+[1.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/package.ps1'
+[1.930s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/package.dsv'
+[1.931s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/package.sh'
+[1.934s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/package.bash'
+[1.935s] INFO:colcon.colcon_core.shell:Creating package script '/home/rbe-01/workspace/ros2_srt/install/ex_2/share/ex_2/package.zsh'
+[1.937s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rbe-01/workspace/ros2_srt/install/ex_2/share/colcon-core/packages/ex_2)
+[1.938s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.939s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.939s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.939s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.960s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.960s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.961s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.999s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rbe-01/workspace/ros2_srt/install/local_setup.ps1'
+[2.003s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rbe-01/workspace/ros2_srt/install/_local_setup_util_ps1.py'
+[2.008s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rbe-01/workspace/ros2_srt/install/setup.ps1'
+[2.011s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rbe-01/workspace/ros2_srt/install/local_setup.sh'
+[2.013s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rbe-01/workspace/ros2_srt/install/_local_setup_util_sh.py'
+[2.015s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rbe-01/workspace/ros2_srt/install/setup.sh'
+[2.018s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rbe-01/workspace/ros2_srt/install/local_setup.bash'
+[2.020s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rbe-01/workspace/ros2_srt/install/setup.bash'
+[2.023s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rbe-01/workspace/ros2_srt/install/local_setup.zsh'
+[2.025s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rbe-01/workspace/ros2_srt/install/setup.zsh'

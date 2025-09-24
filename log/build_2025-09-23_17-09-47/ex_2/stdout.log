@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing ex_2.egg-info/PKG-INFO
+writing dependency_links to ex_2.egg-info/dependency_links.txt
+writing entry points to ex_2.egg-info/entry_points.txt
+writing requirements to ex_2.egg-info/requires.txt
+writing top-level names to ex_2.egg-info/top_level.txt
+reading manifest file 'ex_2.egg-info/SOURCES.txt'
+writing manifest file 'ex_2.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/python3.10/site-packages/ex-2.egg-link (link to .)
+Installing ex_texto script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+Installing ex_texto_sub script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+Installing publica_numeros script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+Installing recebe_numeros script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+
+Installed /home/rbe-01/workspace/ros2_srt/build/ex_2
+running symlink_data

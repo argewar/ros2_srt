@@ -1,0 +1,9 @@
+[console_scripts]
+ex_texto = ex_2.ex_texto:main
+ex_texto_sub = ex_2.ex_texto_sub:main
+executa_quadrado = ex_2.executa_quadrado:main
+procura_xy = ex_2.procura_xy:main
+publica_numeros = ex_2.ex_numero:main
+recebe_numeros = ex_2.multiplica:main
+registra_posicao = ex_2.registra_posicao:main
+

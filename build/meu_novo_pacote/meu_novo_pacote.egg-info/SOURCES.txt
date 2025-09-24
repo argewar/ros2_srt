@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+meu_novo_pacote/__init__.py
+meu_novo_pacote/ola_no.py
+meu_novo_pacote.egg-info/PKG-INFO
+meu_novo_pacote.egg-info/SOURCES.txt
+meu_novo_pacote.egg-info/dependency_links.txt
+meu_novo_pacote.egg-info/entry_points.txt
+meu_novo_pacote.egg-info/requires.txt
+meu_novo_pacote.egg-info/top_level.txt
+meu_novo_pacote.egg-info/zip-safe
+resource/meu_novo_pacote

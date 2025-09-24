@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating meu_novo_pacote.egg-info
+writing meu_novo_pacote.egg-info/PKG-INFO
+writing dependency_links to meu_novo_pacote.egg-info/dependency_links.txt
+writing requirements to meu_novo_pacote.egg-info/requires.txt
+writing top-level names to meu_novo_pacote.egg-info/top_level.txt
+writing manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+reading manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+writing manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages/meu-novo-pacote.egg-link (link to .)
+
+Installed /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote
+running symlink_data
+creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index
+creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index/resource_index
+creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index/resource_index/packages
+symbolically linking /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/resource/meu_novo_pacote -> /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index/resource_index/packages
+symbolically linking /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/package.xml -> /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote

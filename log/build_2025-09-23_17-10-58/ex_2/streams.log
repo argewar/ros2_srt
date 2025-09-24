@@ -1,0 +1,20 @@
+[1.002s] Invoking command in '/home/rbe-01/workspace/ros2_srt/build/ex_2': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/ex_2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/ex_2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/ex_2/build --no-deps symlink_data
+[1.238s] running develop
+[1.399s] running egg_info
+[1.399s] writing ex_2.egg-info/PKG-INFO
+[1.399s] writing dependency_links to ex_2.egg-info/dependency_links.txt
+[1.399s] writing entry points to ex_2.egg-info/entry_points.txt
+[1.400s] writing requirements to ex_2.egg-info/requires.txt
+[1.400s] writing top-level names to ex_2.egg-info/top_level.txt
+[1.401s] reading manifest file 'ex_2.egg-info/SOURCES.txt'
+[1.402s] writing manifest file 'ex_2.egg-info/SOURCES.txt'
+[1.403s] running build_ext
+[1.404s] Creating /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/python3.10/site-packages/ex-2.egg-link (link to .)
+[1.404s] Installing ex_texto script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+[1.404s] Installing ex_texto_sub script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+[1.404s] Installing publica_numeros script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+[1.405s] Installing recebe_numeros script to /home/rbe-01/workspace/ros2_srt/install/ex_2/lib/ex_2
+[1.405s] 
+[1.405s] Installed /home/rbe-01/workspace/ros2_srt/build/ex_2
+[1.405s] running symlink_data
+[1.448s] Invoked command in '/home/rbe-01/workspace/ros2_srt/build/ex_2' returned '0': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/ex_2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/ex_2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/ex_2/build --no-deps symlink_data

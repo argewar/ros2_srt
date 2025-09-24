@@ -1,0 +1,24 @@
+[0.669s] Invoking command in '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/build --no-deps symlink_data
+[0.901s] /usr/lib/python3.10/distutils/dist.py:274: UserWarning: Unknown distribution option: 'eentry_points'
+[0.901s]   warnings.warn(msg)
+[0.926s] running develop
+[1.087s] running egg_info
+[1.088s] creating meu_novo_pacote.egg-info
+[1.088s] writing meu_novo_pacote.egg-info/PKG-INFO
+[1.088s] writing dependency_links to meu_novo_pacote.egg-info/dependency_links.txt
+[1.088s] writing requirements to meu_novo_pacote.egg-info/requires.txt
+[1.089s] writing top-level names to meu_novo_pacote.egg-info/top_level.txt
+[1.089s] writing manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+[1.089s] reading manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+[1.090s] writing manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+[1.091s] running build_ext
+[1.092s] Creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages/meu-novo-pacote.egg-link (link to .)
+[1.092s] 
+[1.092s] Installed /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote
+[1.093s] running symlink_data
+[1.093s] creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index
+[1.093s] creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index/resource_index
+[1.093s] creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index/resource_index/packages
+[1.094s] symbolically linking /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/resource/meu_novo_pacote -> /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/ament_index/resource_index/packages
+[1.094s] symbolically linking /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/package.xml -> /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/share/meu_novo_pacote
+[1.136s] Invoked command in '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote' returned '0': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/build --no-deps symlink_data

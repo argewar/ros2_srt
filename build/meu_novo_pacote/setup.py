@@ -1,0 +1,1 @@
+/home/rbe-01/workspace/ros2_srt/src/meu_novo_pacote/setup.py

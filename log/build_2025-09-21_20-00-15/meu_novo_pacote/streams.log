@@ -1,0 +1,17 @@
+[0.908s] Invoking command in '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/build --no-deps symlink_data
+[1.174s] running develop
+[1.332s] running egg_info
+[1.332s] writing meu_novo_pacote.egg-info/PKG-INFO
+[1.333s] writing dependency_links to meu_novo_pacote.egg-info/dependency_links.txt
+[1.333s] writing entry points to meu_novo_pacote.egg-info/entry_points.txt
+[1.333s] writing requirements to meu_novo_pacote.egg-info/requires.txt
+[1.333s] writing top-level names to meu_novo_pacote.egg-info/top_level.txt
+[1.335s] reading manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+[1.335s] writing manifest file 'meu_novo_pacote.egg-info/SOURCES.txt'
+[1.337s] running build_ext
+[1.337s] Creating /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages/meu-novo-pacote.egg-link (link to .)
+[1.338s] Installing ola_no script to /home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/meu_novo_pacote
+[1.338s] 
+[1.338s] Installed /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote
+[1.338s] running symlink_data
+[1.385s] Invoked command in '/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote' returned '0': PYTHONPATH=/home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rbe-01/workspace/ros2_srt/install/meu_novo_pacote/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rbe-01/workspace/ros2_srt/build/meu_novo_pacote/build --no-deps symlink_data
