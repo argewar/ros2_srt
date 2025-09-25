@@ -36,8 +36,7 @@ class ProcuraXy(Node):
             return
         angulo_desejado = math.atan2(diferenca_x, diferenca_y)
         erro = angulo_desejado - msg.theta
-        parada = Twist()
-        
+                
         if abs(erro) > angulo_minimo:
             # desalinhado: gira com velocidade fixa no sentido do erro
             parada.angular.z = velocidade_angular if erro > 0 else -velocidade_angular
@@ -46,6 +45,8 @@ class ProcuraXy(Node):
             # alinhado: anda reto
             parada.linear.x = velocidade_linear
             parada.angular.z = 0.0
+        
+        parada = Twist()
         self.publisher.publish(parada)
 def main(args=None):
     rclpy.init(args=args)
